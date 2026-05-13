@@ -18,7 +18,7 @@
    --text:rgb(207, 207, 207);
    --secondary:rgb(77, 161, 103);
   --primary: rgb(59, 193, 74);
-  --accent: rgb(78, 110, 93);
+  --accent: rgb(33, 56, 44);
   
 }
 
@@ -138,7 +138,7 @@ header {
 
 .card h3 {
     margin-top: 0;
-    color: var(--base);
+    color: var(--text);
 }
 
 
